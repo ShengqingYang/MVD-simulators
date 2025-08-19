@@ -1,0 +1,25 @@
+function save_mains_capacitor_info(powerFactors, maxVoltCap, minVoltCap, avrVoltCap, simLength, filePath)
+
+if ~iscolumn(powerFactors)
+    powerFactors = powerFactors';
+end
+
+if ~iscolumn(maxVoltCap)
+    maxVoltCap = maxVoltCap';
+end
+
+if ~iscolumn(minVoltCap)
+    minVoltCap = minVoltCap';
+end
+
+if ~iscolumn(avrVoltCap)
+    avrVoltCap = avrVoltCap';
+end
+
+
+capacitorInfoTable = table(powerFactors, maxVoltCap, minVoltCap, avrVoltCap);
+
+writetable();
+
+end
+
